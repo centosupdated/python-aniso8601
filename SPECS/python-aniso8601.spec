@@ -26,7 +26,6 @@ in ISO 8601 format into datetime format.
 
 %prep
 %autosetup -n %{srcname}-%{version}
-exit 1
 
 %build
 %py3_build
